@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mohamed Aziz Mejri is a software engineering student in Tunisia interested in full-stack development and IoT.">
+  <meta name="theme-color" content="#f1efe7">
+  <title>Mohamed Aziz Mejri — Software, with a pulse</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Mohamed Aziz Mejri, home">
+      <span class="brand-mark">AM</span>
+      <span class="brand-name">Mohamed Aziz Mejri<span>SOFTWARE / SYSTEMS</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <span class="menu-toggle-label">Menu</span>
+      <span class="menu-glyph" aria-hidden="true">+</span>
+    </button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="#work">Work <span>01</span></a>
+      <a href="#about">About <span>02</span></a>
+      <a href="#contact">Contact <span>03</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero page-wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> GLSI STUDENT / GROMBALIA, TUNISIA</p>
+        <h1>Software<br>with a <em>pulse.</em></h1>
+        <p class="hero-intro">I build useful interfaces for connected systems: from sensor signals and data to clear, human-friendly software.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#work">Explore the work <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="./Mohamed-Aziz-Mejri-CV.html">View my CV <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="availability"><span>OPEN TO</span> PFE internship · Feb—Jun 2027</p>
+      </div>
+
+      <aside class="signal-panel" aria-label="Interactive signal sketch">
+        <div class="panel-topline">
+          <span>FIELD NOTES / 001</span>
+          <span class="panel-state"><span class="status-dot"></span> LIVE SKETCH</span>
+        </div>
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">A SMALL SIGNAL STUDY</p>
+            <h2>Listen to the<br>shape of data.</h2>
+          </div>
+          <span class="panel-index">01<br>—<br>03</span>
+        </div>
+        <svg class="signal-svg" viewBox="0 0 520 150" role="img" aria-labelledby="wave-title wave-desc">
+          <title id="wave-title">Interactive waveform</title>
+          <desc id="wave-desc">A generated waveform changes when the signal intensity slider moves.</desc>
+          <path class="signal-gridline" d="M0 37.5H520 M0 75H520 M0 112.5H520"></path>
+          <path id="hero-wave" class="signal-wave" d="M0 75 C35 38 55 112 90 75 S145 38 180 75 S235 112 270 75 S325 38 360 75 S415 112 450 75 S495 40 520 75"></path>
+        </svg>
+        <div class="signal-readout">
+          <div><span class="eyebrow">SIGNAL INDEX</span><strong id="signal-value">64</strong></div>
+          <label class="sr-only" for="signal-intensity">Signal intensity</label>
+          <input id="signal-intensity" type="range" min="10" max="100" value="64">
+        </div>
+        <p class="panel-footnote">Generated in-browser · Move the dial to reshape the signal.</p>
+      </aside>
+
+      <div class="hero-coordinates" aria-hidden="true">
+        <span>36°27' N</span>
+        <span>10°44' E</span>
+        <span>BUILD / TEST / LEARN</span>
+      </div>
+    </section>
+
+    <section class="manifesto section-wrap" aria-labelledby="manifesto-title">
+      <div class="section-marker"><span>00</span><span>WORKING IDEA</span></div>
+      <div class="manifesto-copy">
+        <h2 id="manifesto-title">Hardware senses.<br>Software <em>interprets.</em><br>People decide.</h2>
+        <p>My interests sit where software meets the physical world: connected devices, dependable systems, and thoughtful interfaces.</p>
+      </div>
+      <div class="manifesto-stamp" aria-hidden="true">
+        <span>MAKE</span>
+        <span>IT</span>
+        <span>MATTER</span>
+      </div>
+    </section>
+
+    <section class="work-section section-wrap" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <div>
+          <div class="section-marker"><span>01</span><span>SELECTED WORK</span></div>
+          <h2 id="work-title">Three small worlds.<br><em>One curious engineer.</em></h2>
+        </div>
+        <p class="section-aside">Interactive prototypes built to explore useful problems. Each demo states clearly where it uses simulated or sample data.</p>
+      </div>
+
+      <div class="project-grid">
+        <a class="project-card project-farm" href="#farm-demo">
+          <div class="project-visual farm-visual" aria-hidden="true">
+            <span class="visual-label">FIELD / 01</span>
+            <span class="farm-sun"></span>
+            <span class="farm-line farm-line-one"></span>
+            <span class="farm-line farm-line-two"></span>
+            <span class="farm-line farm-line-three"></span>
+            <span class="farm-metric">SOIL 38%</span>
+          </div>
+          <div class="project-meta"><span>01 / IOT</span><span>PROTOTYPE</span></div>
+          <h3>Field Signal</h3>
+          <p>A Smart Farm companion that turns sensor readings into a calm, readable control room.</p>
+          <span class="project-cta">Enter the demo <span aria-hidden="true">↘</span></span>
+        </a>
+
+        <a class="project-card project-pfe" href="#tracker-demo">
+          <div class="project-visual tracker-visual" aria-hidden="true">
+            <span class="visual-label">PIPELINE / 02</span>
+            <span class="tracker-column"><i></i><i></i><i></i></span>
+            <span class="tracker-column tracker-column-mid"><i></i><i></i></span>
+            <span class="tracker-column tracker-column-end"><i></i></span>
+            <span class="tracker-arrow">→</span>
+          </div>
+          <div class="project-meta"><span>02 / PRODUCTIVITY</span><span>LOCAL-FIRST</span></div>
+          <h3>PFE Compass</h3>
+          <p>A simple application tracker for keeping opportunities, follow-ups, and next steps in view.</p>
+          <span class="project-cta">Enter the demo <span aria-hidden="true">↘</span></span>
+        </a>
+
+        <a class="project-card project-energy" href="#energy-demo">
+          <div class="project-visual energy-visual" aria-hidden="true">
+            <span class="visual-label">ENERGY / 03</span>
+            <span class="energy-bar energy-bar-one"></span>
+            <span class="energy-bar energy-bar-two"></span>
+            <span class="energy-bar energy-bar-three"></span>
+            <span class="energy-bar energy-bar-four"></span>
+            <span class="energy-bar energy-bar-five"></span>
+            <span class="energy-baseline"></span>
+          </div>
+          <div class="project-meta"><span>03 / DATA</span><span>SYNTHETIC DATA</span></div>
+          <h3>Quiet Current</h3>
+          <p>An energy-use explorer that makes patterns visible and lets you test a simple savings target.</p>
+          <span class="project-cta">Enter the demo <span aria-hidden="true">↘</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="demo-section section-wrap" id="farm-demo" aria-labelledby="farm-title">
+      <div class="section-marker"><span>01</span><span>FIELD SIGNAL / IOT</span></div>
+      <div class="demo-heading">
+        <div>
+          <p class="eyebrow">SMART FARM COMPANION</p>
+          <h2 id="farm-title">A garden, translated.</h2>
+        </div>
+        <span class="demo-disclosure">BROWSER SIMULATION<br>NO DEVICE CONNECTED</span>
+      </div>
+      <p class="demo-intro">Inspired by my ESP32 Smart Farm prototype. The numbers below are generated in this browser; the irrigation switch is only a simulation.</p>
+      <div class="farm-dashboard">
+        <div class="farm-dashboard-top">
+          <span><span class="status-dot"></span> SENSOR STREAM / SIMULATED</span>
+          <span id="farm-time">READY</span>
+        </div>
+        <div class="metric-grid">
+          <article class="metric-card"><span>AIR TEMPERATURE</span><strong><span id="farm-temp">24.6</span><small>°C</small></strong><i>AMBIENT</i></article>
+          <article class="metric-card"><span>AIR HUMIDITY</span><strong><span id="farm-humidity">58</span><small>%</small></strong><i>RELATIVE</i></article>
+          <article class="metric-card metric-accent"><span>SOIL MOISTURE</span><strong><span id="farm-soil">42</span><small>%</small></strong><i id="farm-soil-note">IN RANGE</i></article>
+        </div>
+        <div class="farm-controls">
+          <div class="farm-mode"><span class="eyebrow">PUMP CONTROL / SIMULATION</span><strong id="farm-mode-label">AUTO MODE</strong><span id="farm-pump-state">Pump idle</span></div>
+          <div class="farm-buttons">
+            <button class="button button-outline" id="farm-mode" type="button">Switch to manual</button>
+            <button class="button button-dark" id="farm-pump" type="button" disabled>Toggle pump</button>
+            <button class="button button-quiet" id="farm-step" type="button">Next reading ↗</button>
+          </div>
+        </div>
+        <p class="live-message" id="farm-message" aria-live="polite">Demo ready. No hardware commands are sent.</p>
+      </div>
+    </section>
+
+    <section class="demo-section section-wrap" id="tracker-demo" aria-labelledby="tracker-title">
+      <div class="section-marker"><span>02</span><span>PFE COMPASS / LOCAL-FIRST</span></div>
+      <div class="demo-heading">
+        <div>
+          <p class="eyebrow">APPLICATION PIPELINE</p>
+          <h2 id="tracker-title">Keep the next step close.</h2>
+        </div>
+        <span class="demo-disclosure">SAVED IN THIS BROWSER<br>NO ACCOUNT REQUIRED</span>
+      </div>
+      <p class="demo-intro">Add opportunities and track their status. The starter cards are fictional examples; anything you add stays in this browser's local storage.</p>
+      <div class="tracker-app">
+        <form class="tracker-form" id="tracker-form">
+          <label>Company or team<input name="company" required maxlength="70" placeholder="e.g. Example Systems"></label>
+          <label>Role or topic<input name="role" required maxlength="90" placeholder="e.g. IoT software PFE"></label>
+          <label>Next step
+            <select name="status">
+              <option value="To explore">To explore</option>
+              <option value="Applied">Applied</option>
+              <option value="Interview">Interview</option>
+              <option value="Offer">Offer</option>
+            </select>
+          </label>
+          <button class="button button-dark" type="submit">Add to tracker <span aria-hidden="true">+</span></button>
+        </form>
+        <div class="tracker-toolbar">
+          <div class="filter-group" role="group" aria-label="Filter opportunities">
+            <button class="filter-button is-active" data-filter="All" type="button">All</button>
+            <button class="filter-button" data-filter="To explore" type="button">To explore</button>
+            <button class="filter-button" data-filter="Applied" type="button">Applied</button>
+            <button class="filter-button" data-filter="Interview" type="button">Interview</button>
+            <button class="filter-button" data-filter="Offer" type="button">Offer</button>
+          </div>
+          <button class="reset-button" id="tracker-reset" type="button">Reset sample</button>
+        </div>
+        <div class="tracker-list" id="tracker-list" aria-live="polite"></div>
+        <p class="live-message" id="tracker-message" aria-live="polite">Sample opportunities are fictional and for demonstration only.</p>
+      </div>
+    </section>
+
+    <section class="demo-section section-wrap" id="energy-demo" aria-labelledby="energy-title">
+      <div class="section-marker"><span>03</span><span>QUIET CURRENT / DATA</span></div>
+      <div class="demo-heading">
+        <div>
+          <p class="eyebrow">ENERGY PATTERN EXPLORER</p>
+          <h2 id="energy-title">Notice the rhythm.</h2>
+        </div>
+        <span class="demo-disclosure">SYNTHETIC DATA<br>NOT A REAL METER</span>
+      </div>
+      <p class="demo-intro">A small data-viz prototype for exploring usage patterns. Adjust the target to see a hypothetical reduction; the dataset is generated for this demo.</p>
+      <div class="energy-dashboard">
+        <div class="energy-topline"><span>WEEKLY PROFILE / SAMPLE SERIES</span><span>UNIT: kWh</span></div>
+        <div class="energy-chart-wrap">
+          <canvas id="energy-chart" aria-label="Bar chart of synthetic daily energy use"></canvas>
+          <p class="sr-only" id="energy-chart-summary"></p>
+        </div>
+        <div class="energy-summary">
+          <div class="energy-stat"><span>7-DAY TOTAL</span><strong><span id="energy-total">0</span><small> kWh</small></strong></div>
+          <div class="energy-stat"><span>DAILY AVERAGE</span><strong><span id="energy-average">0</span><small> kWh</small></strong></div>
+          <label class="energy-control"><span>TEST A SAVING TARGET <strong id="energy-target-label">12%</strong></span><input id="energy-target" type="range" min="0" max="30" value="12"><small>Hypothetical reduction: <b id="energy-saved">0</b> kWh / week</small></label>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-wrap" id="about" aria-labelledby="about-title">
+      <div class="section-marker"><span>04</span><span>ABOUT / TOOLKIT</span></div>
+      <div class="about-grid">
+        <div>
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2 id="about-title">Curiosity, then<br><em>craft.</em></h2>
+        </div>
+        <div class="about-copy">
+          <p>I'm a final-year Software Engineering and Information Systems student at Leaders University. I enjoy taking a system apart, understanding the signal underneath, and building a clear way to use it.</p>
+          <p>My current toolkit includes Python, Java, C, TypeScript, Spring Boot, React, SQL, ESP32, MicroPython, Docker, and Git. I am looking for a PFE internship from February to June 2027.</p>
+          <div class="toolkit" aria-label="Selected technologies">
+            <span>PYTHON</span><span>JAVA</span><span>SPRING BOOT</span><span>REACT</span><span>SQL</span><span>ESP32</span><span>MICROPYTHON</span><span>DOCKER</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact" aria-labelledby="contact-title">
+      <div class="section-marker"><span>05</span><span>CONTACT</span></div>
+      <div class="contact-content">
+        <p class="eyebrow">HAVE A GOOD PROBLEM?</p>
+        <h2 id="contact-title">Let's build<br><em>something useful.</em></h2>
+        <a class="contact-email" href="mailto:mohamedazizmejri05@gmail.com">mohamedazizmejri05@gmail.com <span aria-hidden="true">↗</span></a>
+        <div class="contact-links">
+          <a href="https://github.com/zizou505" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="./Mohamed-Aziz-Mejri-CV.html">CV <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="contact-mark" aria-hidden="true">AM</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#top">AM / 2026</a>
+    <span>Made in Grombalia, Tunisia</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
