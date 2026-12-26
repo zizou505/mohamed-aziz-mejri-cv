@@ -1,5 +1,10 @@
 "use strict";
 
+const currentYear = document.querySelector("#current-year");
+if (currentYear) {
+  currentYear.textContent = String(new Date().getFullYear());
+}
+
 const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector("#primary-nav");
 

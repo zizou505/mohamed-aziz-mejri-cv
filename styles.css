@@ -187,6 +187,12 @@ input[type="range"] { width: 100%; accent-color: var(--green); cursor: pointer; 
 .about-grid h2 { font-size: clamp(54px, 8vw, 94px); line-height: 0.91; }
 .about-copy { padding-top: 5px; }
 .about-copy p { margin: 0 0 16px; color: #4f5954; font-size: 14px; line-height: 1.8; }
+.experience-list { margin: 25px 0 22px; border-top: 1px solid var(--line); }
+.experience-item { padding: 17px 0 15px; border-bottom: 1px solid var(--line); }
+.experience-meta { display: flex; justify-content: space-between; gap: 12px; color: var(--muted); font-family: var(--mono); font-size: 8px; letter-spacing: 0.8px; }
+.experience-meta span { color: var(--blue); }
+.experience-item h3 { margin: 10px 0 6px; font-family: var(--serif); font-size: 20px; font-weight: 400; letter-spacing: -0.02em; }
+.about-copy .experience-item p { margin: 0; font-size: 12px; line-height: 1.65; }
 .toolkit { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
 .toolkit span { padding: 8px 10px; border: 1px solid var(--line); color: var(--green-dark); font-family: var(--mono); font-size: 8px; letter-spacing: 0.7px; }
 .contact-section { position: relative; display: grid; grid-template-columns: 0.65fr 2fr 0.5fr; gap: 30px; align-items: start; min-height: 450px; padding-top: 78px; padding-bottom: 76px; overflow: hidden; border-top: 1px solid var(--line); }
@@ -194,6 +200,7 @@ input[type="range"] { width: 100%; accent-color: var(--green); cursor: pointer; 
 .contact-content .eyebrow { margin-bottom: 19px; }
 .contact-content h2 { margin-bottom: 25px; font-size: clamp(56px, 8vw, 94px); line-height: 0.91; }
 .contact-email { display: inline-block; padding-bottom: 7px; border-bottom: 1px solid var(--green); color: var(--green-dark); font-family: var(--serif); font-size: clamp(18px, 2.4vw, 26px); text-decoration: none; }
+.contact-address { margin: 9px 0 0; color: var(--muted); font-family: var(--mono); font-size: 10px; }
 .contact-email span, .contact-links a span { color: var(--orange); }
 .contact-links { display: flex; gap: 24px; margin-top: 23px; }
 .contact-mark { color: rgb(36 92 80 / 8%); font-family: var(--serif); font-size: clamp(100px, 18vw, 245px); letter-spacing: -0.12em; line-height: 0.75; }
@@ -264,6 +271,8 @@ input[type="range"] { width: 100%; accent-color: var(--green); cursor: pointer; 
   .energy-summary { grid-template-columns: 1fr 1fr; padding: 15px 10px; }
   .energy-control { grid-column: span 2; padding-top: 8px; }
   .about-grid { grid-template-columns: 1fr; gap: 22px; }
+  .experience-meta { font-size: 7px; }
+  .experience-item h3 { font-size: 18px; }
   .about-grid h2 { font-size: clamp(60px, 17vw, 88px); }
   .contact-section { min-height: 0; }
   .contact-mark { position: absolute; right: 3px; bottom: 24px; font-size: 100px; }

@@ -1,6 +1,6 @@
 # Mohamed Aziz Mejri — Portfolio
 
-An original, static portfolio with three interactive prototypes. The layout takes broad inspiration from editorial typography and the interactive feel of the supplied reference; its design, copy, and code are original.
+An original, static portfolio highlighting Mohamed's PFE availability, internship experience, and Smart Farm IoT project, with three interactive prototypes. The layout takes broad inspiration from editorial typography and the interactive feel of the supplied reference; its design, copy, and code are original.
 
 ## Run locally
 
