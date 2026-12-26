@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohamed Aziz Mejri - CV</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 13mm 15mm;
+    }
+
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #17212b;
+      background: #fff;
+      font-size: 10pt;
+      line-height: 1.35;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      max-width: 210mm;
+      margin: 0 auto;
+      padding: 14mm 15mm;
+      background: #fff;
+    }
+
+    header {
+      border-bottom: 2px solid #176b73;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      color: #123b45;
+      font-size: 25pt;
+      letter-spacing: 0.3px;
+      margin: 0 0 3px;
+    }
+
+    .headline {
+      color: #176b73;
+      font-size: 11pt;
+      font-weight: 700;
+      margin: 0 0 8px;
+    }
+
+    .contact {
+      color: #394b55;
+      font-size: 9pt;
+      margin: 0;
+    }
+
+    a {
+      color: #176b73;
+      text-decoration: none;
+    }
+
+    section {
+      margin: 11px 0 0;
+    }
+
+    h2 {
+      border-bottom: 1px solid #b9d1d2;
+      color: #176b73;
+      font-size: 10.5pt;
+      letter-spacing: 0.7px;
+      margin: 0 0 6px;
+      padding-bottom: 3px;
+      text-transform: uppercase;
+    }
+
+    p {
+      margin: 0 0 5px;
+    }
+
+    .entry {
+      margin-bottom: 8px;
+    }
+
+    .entry-heading {
+      align-items: baseline;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 1px;
+    }
+
+    .entry-heading strong {
+      color: #17212b;
+    }
+
+    .date {
+      color: #51636b;
+      flex: 0 0 auto;
+      font-size: 9pt;
+    }
+
+    .subheading {
+      color: #51636b;
+      font-size: 9pt;
+      margin-bottom: 3px;
+    }
+
+    ul {
+      margin: 3px 0 0;
+      padding-left: 17px;
+    }
+
+    li {
+      margin: 0 0 2px;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3px 14px;
+    }
+
+    .skill-label {
+      color: #123b45;
+      font-weight: 700;
+    }
+
+    .note {
+      color: #51636b;
+      font-size: 9pt;
+    }
+
+    @media print {
+      body {
+        max-width: none;
+        padding: 0;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      section,
+      .entry {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mohamed Aziz Mejri</h1>
+    <p class="headline">Software Engineering &amp; Information Systems Student | Full-Stack Development | IoT</p>
+    <p class="contact">
+      Grombalia, Tunisia ·
+      <a href="mailto:mohamedazizmejri05@gmail.com">mohamedazizmejri05@gmail.com</a> ·
+      +216 24 269 222 ·
+      <a href="https://github.com/zizou505">github.com/zizou505</a>
+    </p>
+  </header>
+
+  <section>
+    <h2>Profile</h2>
+    <p>
+      Final-year Software Engineering and Information Systems (GLSI) student at Leaders University,
+      seeking a PFE graduation internship from February to June 2027. Practical experience in
+      full-stack development, embedded IoT prototyping, and cybersecurity lab environments.
+      Interested in building reliable software and connected systems, with a methodical approach
+      to troubleshooting, documentation, and implementation.
+    </p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="entry-heading">
+        <strong>Software Engineering and Information Systems (GLSI)</strong>
+        <span class="date">Expected 2027</span>
+      </div>
+      <p class="subheading">Leaders University · Third/final year</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="entry">
+      <div class="entry-heading">
+        <strong>Cybersecurity Lab Intern · Tunisie Câble</strong>
+        <span class="date">Aug 2026 – Oct 2026</span>
+      </div>
+      <p class="subheading">Grombalia, Tunisia</p>
+      <ul>
+        <li>Completed practical lab work with Oracle VirtualBox, Kali Linux, Ubuntu Server, and pfSense.</li>
+        <li>Worked on system configuration and hands-on troubleshooting in a controlled lab environment.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Project</h2>
+    <div class="entry">
+      <div class="entry-heading">
+        <strong>My Smart Farm · IoT Prototype</strong>
+        <span class="date">May 2026 – Jun 2026</span>
+      </div>
+      <ul>
+        <li>Built a connected-farm prototype integrating an ESP32, DHT22, soil-moisture sensor, and relay-controlled water pump.</li>
+        <li>Used MicroPython, Firebase Realtime Database, and Thunkable for device logic, data connectivity, and a mobile interface.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <p><span class="skill-label">Programming:</span> Python, Java, C, TypeScript</p>
+      <p><span class="skill-label">Development:</span> Spring Boot, React</p>
+      <p><span class="skill-label">Data:</span> SQL, Firebase Realtime Database</p>
+      <p><span class="skill-label">Embedded / IoT:</span> ESP32, MicroPython, DHT22, sensors</p>
+      <p><span class="skill-label">Tools:</span> Docker, Git, Android Studio, Thunkable</p>
+      <p><span class="skill-label">Systems:</span> Ubuntu Server, Kali Linux, VirtualBox, pfSense</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <p>English — Professional working proficiency · French — Working proficiency (TCF B2 candidate) · German — A1</p>
+  </section>
+</body>
+</html>
